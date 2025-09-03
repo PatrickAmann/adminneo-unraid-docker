@@ -1,0 +1,26 @@
+<?xml version="1.0"?>
+<Container version="2">
+  <Name>AdminNeo</Name>
+  <Repository>adminneoorg/adminneo:latest</Repository>
+  <Registry>https://hub.docker.com/r/adminneoorg/adminneo</Registry>
+  <Network>bridge</Network>
+  <MyIP/>
+  <Shell>sh</Shell>
+  <Privileged>false</Privileged>
+  <Support/>
+  <Project/>
+  <Overview>AdminNeo - Database management tool for MariaDB/MySQL/Postgres, running in Docker on Unraid.</Overview>
+  <Category/>
+  <WebUI>http://[IP]:[PORT:8082]</WebUI>
+  <TemplateURL/>
+  <Icon>https://raw.githubusercontent.com/adminneo-org/adminneo/main/logo.png</Icon>
+  <ExtraParams/>
+  <PostArgs/>
+  <CPUset/>
+  <DonateText/>
+  <DonateLink/>
+  <Requires/>
+  <Config Name="WebUI Port" Target="8080" Default="8082" Mode="tcp" Description="WebUI Port on Host" Type="Port" Display="always" Required="true" Mask="false">8082</Config>
+  <Config Name="Config file (adminneo-config.php)" Target="/var/www/html/adminneo-config.php" Default="/mnt/user/appdata/AdminNeo/adminneo-config.php" Mode="rw" Description="create a configuration file for persistent config. See https://www.adminneo.org/configuration" Type="Path" Display="always" Required="false" Mask="false">/mnt/user/appdata/AdminNeo/adminneo-config.php</Config>
+  <TailscaleStateDir/>
+</Container>
